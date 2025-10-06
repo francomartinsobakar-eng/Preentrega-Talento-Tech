@@ -1,0 +1,1 @@
+Ok, Franco Sobakar informa: Esta preentrega consiste en una pagina web de ventas en linea que cuenta con 9 productos por el momento
