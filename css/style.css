@@ -82,7 +82,7 @@ h2{
 }
 
 button {
-  background-color: #4CAF50;
+  background-color: #410DDE;
   color: white;
   border: none;
   padding: 10px 15px;
@@ -344,4 +344,70 @@ h5{
     color: #0710FA;
     background-color: white;
     font-size: 30px;
+}
+button:hover {
+  background-color: #6439ED;
+}
+
+#productos-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  color: white;
+  border-color: white;
+}
+
+.card {
+    color: black;
+    border-color: #410DDE;
+    width: 250px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: transform .2s;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;     
+}
+
+.card h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.card p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.card button {
+    background: #410DDE;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #6439ED;
+    color: white;
+}
+
+#lista li { 
+color: purple;
+font-size: 20px; 
+margin: 5px 0; 
+padding: 10px;
+text-align: left; 
+border: 1px solid #ccc; 
 }
